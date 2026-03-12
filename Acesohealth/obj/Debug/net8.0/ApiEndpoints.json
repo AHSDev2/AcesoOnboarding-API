@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "Acesohealth.Controllers.AuthenticateController",
+    "Method": "LoginAsync",
+    "RelativePath": "api/Authenticate/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Acesohealth.Core.ApiModels.LoginViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Acesohealth.Controllers.UserProfileController",
+    "Method": "GetUserTypeAsync",
+    "RelativePath": "api/UserProfile/get/usertype",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Acesohealth.Controllers.UserProfileController",
+    "Method": "RegisterAsync",
+    "RelativePath": "api/UserProfile/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Acesohealth.Core.Features.Commands.User.CreateUserCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

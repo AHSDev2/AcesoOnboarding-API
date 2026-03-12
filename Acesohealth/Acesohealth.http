@@ -1,0 +1,6 @@
+@Acesohealth_HostAddress = http://localhost:5293
+
+GET {{Acesohealth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

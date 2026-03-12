@@ -1,0 +1,15 @@
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\bin\Debug\net8.0\Acesohealth.Infrastructure.deps.json
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\bin\Debug\net8.0\Acesohealth.Infrastructure.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\bin\Debug\net8.0\Acesohealth.Infrastructure.pdb
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\bin\Debug\net8.0\Acesohealth.Core.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\bin\Debug\net8.0\Acesohealth.Core.pdb
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.csproj.AssemblyReference.cache
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.AssemblyInfoInputs.cache
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.AssemblyInfo.cs
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohea.E180BB17.Up2Date
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\refint\Acesohealth.Infrastructure.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\Acesohealth.Infrastructure.pdb
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Infrastructure\obj\Debug\net8.0\ref\Acesohealth.Infrastructure.dll

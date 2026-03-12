@@ -1,0 +1,12 @@
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\bin\Debug\net8.0\Acesohealth.Core.deps.json
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\bin\Debug\net8.0\Acesohealth.Core.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\bin\Debug\net8.0\Acesohealth.Core.pdb
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.csproj.AssemblyReference.cache
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.AssemblyInfoInputs.cache
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.AssemblyInfo.cs
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.csproj.CoreCompileInputs.cache
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\refint\Acesohealth.Core.dll
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\Acesohealth.Core.pdb
+D:\Navneet\A_D (API Dot net Core)\AcesoHealth\Acesohealth\Acesohealth.Core\obj\Debug\net8.0\ref\Acesohealth.Core.dll
